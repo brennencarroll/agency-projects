@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 80" width="300" height="80">
+  <defs>
+    <!-- Gold gradient -->
+    <linearGradient id="goldGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#e6c068"/>
+      <stop offset="50%" style="stop-color:#d4a853"/>
+      <stop offset="100%" style="stop-color:#b8923f"/>
+    </linearGradient>
+    <!-- Silver gradient -->
+    <linearGradient id="silverGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#d0d0d0"/>
+      <stop offset="50%" style="stop-color:#a8a8a8"/>
+      <stop offset="100%" style="stop-color:#888888"/>
+    </linearGradient>
+  </defs>
+
+  <!-- House/Roof Icon - simplified geometric -->
+  <g transform="translate(10, 8)">
+    <!-- Roof -->
+    <path d="M25 28 L0 28 L25 4 L50 28 L25 28" fill="none" stroke="url(#goldGradient)" stroke-width="3" stroke-linejoin="miter"/>
+    <!-- House body hint -->
+    <rect x="8" y="28" width="34" height="28" fill="none" stroke="url(#silverGradient)" stroke-width="2.5"/>
+    <!-- Door -->
+    <rect x="19" y="38" width="12" height="18" fill="url(#goldGradient)" opacity="0.3"/>
+    <rect x="19" y="38" width="12" height="18" fill="none" stroke="url(#goldGradient)" stroke-width="2"/>
+  </g>
+
+  <!-- Company Name -->
+  <g transform="translate(75, 0)">
+    <!-- RUDI'S in gold -->
+    <text x="0" y="38" font-family="'Montserrat', 'Helvetica Neue', Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="1" fill="url(#goldGradient)">RUDI'S</text>
+    <!-- ENTERPRISES in silver -->
+    <text x="0" y="62" font-family="'Montserrat', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="500" letter-spacing="3" fill="url(#silverGradient)">ENTERPRISES</text>
+  </g>
+</svg>

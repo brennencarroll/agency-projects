@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Rudi's Enterprises - Professional construction services for residential and commercial projects. Kitchen, bathroom, landscaping, additions and more.">
+    <title>Rudi's Enterprises | We're Constructing Excellence</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main>
+        <!-- Hero Section with Transparent Header Overlay -->
+        <section class="hero hero-fullpage">
+            <!-- Slideshow Background Images -->
+            <div class="hero-slideshow">
+                <div class="hero-slide active" style="background-image: url('assets/hero-slide-1.jpg')"></div>
+                <div class="hero-slide" style="background-image: url('assets/hero-slide-2.jpg')"></div>
+            </div>
+            <div class="hero-overlay"></div>
+
+            <!-- Transparent Header Inside Hero -->
+            <header class="header header-transparent">
+                <nav class="nav-main">
+                    <div class="container">
+                        <div class="nav-main-inner">
+                            <a href="/" class="nav-logo">
+                                <img src="assets/logo-rudis-enterprises-light.svg" alt="Rudi's Enterprises" class="logo-image">
+                            </a>
+
+                            <button class="nav-toggle" aria-label="Toggle navigation">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </button>
+
+                            <ul class="nav-menu">
+                                <li><a href="#" class="nav-link active">Home</a></li>
+                                <li><a href="#about" class="nav-link">About</a></li>
+                                <li><a href="#projects" class="nav-link">Our Work</a></li>
+                                <li><a href="#services" class="nav-link">Commercial</a></li>
+                                <li><a href="#services" class="nav-link">Residential</a></li>
+                                <li><a href="#contact" class="nav-link">Contact</a></li>
+                            </ul>
+
+                            <a href="tel:9789962483" class="nav-cta btn btn-accent">
+                                24 Hour Emergency Service
+                            </a>
+                        </div>
+                    </div>
+                </nav>
+            </header>
+
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <h1 class="hero-headline">We're Constructing <span class="text-accent">Excellence</span></h1>
+                    <div class="hero-cta-wrapper">
+                        <a href="#projects" class="btn btn-primary btn-with-icon">
+                            Check Out Our Work
+                            <span class="btn-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                    <polyline points="12 5 19 12 12 19"></polyline>
+                                </svg>
+                            </span>
+                        </a>
+                        <a href="#contact" class="btn btn-outline-light btn-with-icon">
+                            Get Free Estimate
+                            <span class="btn-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                    <polyline points="12 5 19 12 12 19"></polyline>
+                                </svg>
+                            </span>
+                        </a>
+                    </div>
+                    <!-- Hero Rating -->
+                    <div class="hero-rating">
+                        <span class="rating-score">5.0</span>
+                        <div class="rating-stars">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        </div>
+                        <span class="rating-count">Based on 200+ Reviews</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section - Split Layout -->
+        <section class="about-section about-split" id="about">
+            <div class="container">
+                <div class="about-grid">
+                    <!-- Left: Illustration -->
+                    <div class="about-illustration">
+                        <div class="illustration-placeholder">
+                            <svg viewBox="0 0 400 500" fill="none" stroke="currentColor" stroke-width="0.5">
+                                <!-- Architectural line drawing placeholder -->
+                                <rect x="50" y="100" width="300" height="350" stroke="#d4a853" stroke-width="1"/>
+                                <rect x="80" y="150" width="80" height="120" stroke="#d4a853"/>
+                                <rect x="240" y="150" width="80" height="120" stroke="#d4a853"/>
+                                <rect x="140" y="300" width="120" height="150" stroke="#d4a853"/>
+                                <line x1="50" y1="100" x2="200" y2="20" stroke="#d4a853"/>
+                                <line x1="200" y1="20" x2="350" y2="100" stroke="#d4a853"/>
+                                <circle cx="200" cy="200" r="30" stroke="#d4a853"/>
+                                <line x1="0" y1="450" x2="400" y2="450" stroke="#333" stroke-width="2"/>
+                            </svg>
+                        </div>
+                    </div>
+
+                    <!-- Right: Content + Stats -->
+                    <div class="about-content">
+                        <h2 class="section-headline">About Us</h2>
+                        <p class="about-description">At <span class="text-accent">Rudi's Enterprises</span>, we're not your average local contractors. We provide a full range of services to residential and commercial clients. From framing and finish carpentry to siding, decks, doors, porches, window installation, and painting, from complete general construction to plumbing, electrical, flooring, roofing, siding, and 24/7 emergency services, <span class="text-accent">Rudi's Enterprises</span> has you covered.</p>
+                        <a href="#" class="link-with-icon">
+                            More About Us
+                            <span class="link-icon">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                    <polyline points="12 5 19 12 12 19"></polyline>
+                                </svg>
+                            </span>
+                        </a>
+
+                        <div class="stats-grid-2x2">
+                            <div class="stat-item">
+                                <div class="stat-value">13<span class="stat-suffix">+</span></div>
+                                <div class="stat-divider"></div>
+                                <div class="stat-label">Years Of Experience</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-value">A<span class="stat-suffix">+</span></div>
+                                <div class="stat-divider"></div>
+                                <div class="stat-label">Rating With The BBB</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-value">5000<span class="stat-suffix">+</span></div>
+                                <div class="stat-divider"></div>
+                                <div class="stat-label">Completed Projects</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-value">20</div>
+                                <div class="stat-divider"></div>
+                                <div class="stat-label">Expert Employees</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Highlighted Services -->
+        <section class="services-section services-grid-small" id="services">
+            <div class="container">
+                <h2 class="section-headline text-center">Highlighted Services</h2>
+
+                <div class="services-grid">
+                    <a href="#" class="service-card-small">
+                        <div class="service-card-image">
+                            <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=400&h=300&fit=crop" alt="Kitchen" loading="lazy">
+                        </div>
+                        <h3 class="service-card-title">Kitchen</h3>
+                    </a>
+                    <a href="#" class="service-card-small">
+                        <div class="service-card-image">
+                            <img src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=400&h=300&fit=crop" alt="Bathroom" loading="lazy">
+                        </div>
+                        <h3 class="service-card-title">Bathroom</h3>
+                    </a>
+                    <a href="#" class="service-card-small">
+                        <div class="service-card-image">
+                            <img src="https://images.unsplash.com/photo-1558904541-efa843a96f01?w=400&h=300&fit=crop" alt="Landscaping" loading="lazy">
+                        </div>
+                        <h3 class="service-card-title">Landscaping</h3>
+                    </a>
+                    <a href="#" class="service-card-small">
+                        <div class="service-card-image">
+                            <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=400&h=300&fit=crop" alt="Additions & Renovations" loading="lazy">
+                        </div>
+                        <h3 class="service-card-title">Additions & Renovations</h3>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Services -->
+        <section class="services-section services-featured">
+            <div class="container">
+                <div class="services-featured-grid">
+                    <div class="service-card-featured" style="background-image: url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800&h=500&fit=crop')">
+                        <div class="service-card-overlay"></div>
+                        <div class="service-card-content">
+                            <h3 class="service-card-title">Residential Construction</h3>
+                            <a href="#" class="btn btn-outline-light btn-with-icon btn-sm">
+                                View Services
+                                <span class="btn-icon">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <circle cx="12" cy="12" r="10"></circle>
+                                        <polyline points="12 16 16 12 12 8"></polyline>
+                                        <line x1="8" y1="12" x2="16" y2="12"></line>
+                                    </svg>
+                                </span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="service-card-featured" style="background-image: url('https://images.unsplash.com/photo-1541123603104-512919d6a96c?w=800&h=500&fit=crop')">
+                        <div class="service-card-overlay"></div>
+                        <div class="service-card-content">
+                            <h3 class="service-card-title">Commercial Construction</h3>
+                            <a href="#" class="btn btn-outline-light btn-with-icon btn-sm">
+                                View Services
+                                <span class="btn-icon">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <circle cx="12" cy="12" r="10"></circle>
+                                        <polyline points="12 16 16 12 12 8"></polyline>
+                                        <line x1="8" y1="12" x2="16" y2="12"></line>
+                                    </svg>
+                                </span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- How It Works -->
+        <section class="process-section">
+            <div class="container">
+                <div class="process-grid">
+                    <div class="process-image">
+                        <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=600&h=700&fit=crop" alt="Construction worker" loading="lazy">
+                    </div>
+
+                    <div class="process-content">
+                        <h2 class="section-headline">How it works</h2>
+
+                        <div class="process-accordion">
+                            <div class="accordion-item active">
+                                <button class="accordion-header" aria-expanded="true">
+                                    <span class="accordion-number">1.</span>
+                                    <span class="accordion-title">Book an appointment</span>
+                                    <span class="accordion-icon">
+                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                            <line x1="12" y1="5" x2="12" y2="19"></line>
+                                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                                        </svg>
+                                    </span>
+                                </button>
+                                <div class="accordion-content">
+                                    <p>Schedule a convenient time for us to visit your property and discuss your project needs.</p>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <button class="accordion-header" aria-expanded="false">
+                                    <span class="accordion-number">2.</span>
+                                    <span class="accordion-title">Free estimate</span>
+                                    <span class="accordion-icon">
+                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                            <line x1="12" y1="5" x2="12" y2="19"></line>
+                                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                                        </svg>
+                                    </span>
+                                </button>
+                                <div class="accordion-content">
+                                    <p>Receive a detailed, no-obligation estimate for your project with transparent pricing.</p>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <button class="accordion-header" aria-expanded="false">
+                                    <span class="accordion-number">3.</span>
+                                    <span class="accordion-title">Start project</span>
+                                    <span class="accordion-icon">
+                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                            <line x1="12" y1="5" x2="12" y2="19"></line>
+                                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                                        </svg>
+                                    </span>
+                                </button>
+                                <div class="accordion-content">
+                                    <p>Once approved, our expert team begins work with quality materials and skilled craftsmanship.</p>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <button class="accordion-header" aria-expanded="false">
+                                    <span class="accordion-number">4.</span>
+                                    <span class="accordion-title">Finish on schedule</span>
+                                    <span class="accordion-icon">
+                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                            <line x1="12" y1="5" x2="12" y2="19"></line>
+                                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                                        </svg>
+                                    </span>
+                                </button>
+                                <div class="accordion-content">
+                                    <p>We complete your project on time and to your complete satisfaction, with thorough cleanup.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Gallery -->
+        <section class="projects-section" id="projects">
+            <div class="container">
+                <h2 class="section-headline text-center">Our latest projects</h2>
+
+                <div class="projects-tabs">
+                    <button class="tab-btn active" data-tab="kitchen">Kitchen</button>
+                    <button class="tab-btn" data-tab="bathroom">Bathroom</button>
+                    <button class="tab-btn" data-tab="landscaping">Landscaping</button>
+                    <button class="tab-btn" data-tab="additions">Additions</button>
+                </div>
+
+                <div class="projects-gallery">
+                    <div class="tab-content active" id="tab-kitchen">
+                        <div class="gallery-grid">
+                            <a href="#" class="gallery-item">
+                                <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600&h=400&fit=crop" alt="Kitchen Project 1" loading="lazy">
+                            </a>
+                            <a href="#" class="gallery-item">
+                                <img src="https://images.unsplash.com/photo-1556909172-54557c7e4fb7?w=600&h=400&fit=crop" alt="Kitchen Project 2" loading="lazy">
+                            </a>
+                            <a href="#" class="gallery-item">
+                                <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&h=400&fit=crop" alt="Kitchen Project 3" loading="lazy">
+                            </a>
+                        </div>
+                    </div>
+                    <div class="tab-content" id="tab-bathroom">
+                        <div class="gallery-grid">
+                            <a href="#" class="gallery-item">
+                                <img src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=600&h=400&fit=crop" alt="Bathroom Project 1" loading="lazy">
+                            </a>
+                            <a href="#" class="gallery-item">
+                                <img src="https://images.unsplash.com/photo-1600566752355-35792bedcfea?w=600&h=400&fit=crop" alt="Bathroom Project 2" loading="lazy">
+                            </a>
+                            <a href="#" class="gallery-item">
+                                <img src="https://images.unsplash.com/photo-1620626011761-996317b8d101?w=600&h=400&fit=crop" alt="Bathroom Project 3" loading="lazy">
+                            </a>
+                        </div>
+                    </div>
+                    <div class="tab-content" id="tab-landscaping">
+                        <div class="gallery-grid">
+                            <a href="#" class="gallery-item">
+                                <img src="https://images.unsplash.com/photo-1558904541-efa843a96f01?w=600&h=400&fit=crop" alt="Landscaping Project 1" loading="lazy">
+                            </a>
+                            <a href="#" class="gallery-item">
+                                <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=600&h=400&fit=crop" alt="Landscaping Project 2" loading="lazy">
+                            </a>
+                            <a href="#" class="gallery-item">
+                                <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=600&h=400&fit=crop" alt="Landscaping Project 3" loading="lazy">
+                            </a>
+                        </div>
+                    </div>
+                    <div class="tab-content" id="tab-additions">
+                        <div class="gallery-grid">
+                            <a href="#" class="gallery-item">
+                                <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=600&h=400&fit=crop" alt="Addition Project 1" loading="lazy">
+                            </a>
+                            <a href="#" class="gallery-item">
+                                <img src="https://images.unsplash.com/photo-1600585154363-67eb9e2e2099?w=600&h=400&fit=crop" alt="Addition Project 2" loading="lazy">
+                            </a>
+                            <a href="#" class="gallery-item">
+                                <img src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=600&h=400&fit=crop" alt="Addition Project 3" loading="lazy">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="projects-cta">
+                    <a href="#" class="link-with-icon">
+                        To all projects
+                        <span class="link-icon link-icon-circle">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg>
+                        </span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="testimonials-section">
+            <div class="container">
+                <h2 class="section-headline text-center">Testimonials</h2>
+
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <div class="testimonial-quote-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M11 7H7a4 4 0 0 0-4 4v6h6v-6H5a4 4 0 0 1 4-4h2V7zm10 0h-4a4 4 0 0 0-4 4v6h6v-6h-4a4 4 0 0 1 4-4h2V7z"/>
+                            </svg>
+                        </div>
+                        <p class="testimonial-text">After meeting with Frank and his wife Ale at their loving home and his crew on a kitchen remodeling project, Rudi and Antonio were wonderful! They were great to work with and answered every question we had. We highly recommend this company because of their expertise, attention to detail, and cleanliness. They made us feel right at home and we couldn't be more grateful.</p>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=60&h=60&fit=crop&crop=face" alt="Customer" class="testimonial-avatar">
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-quote-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M11 7H7a4 4 0 0 0-4 4v6h6v-6H5a4 4 0 0 1 4-4h2V7zm10 0h-4a4 4 0 0 0-4 4v6h6v-6h-4a4 4 0 0 1 4-4h2V7z"/>
+                            </svg>
+                        </div>
+                        <p class="testimonial-text">Frank and his team just completed a full bathroom remodel for us. We couldn't be more pleased with the results. The crew was always courteous and tidy. Frank is always professional and responsive. Would definitely use again.</p>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=60&h=60&fit=crop&crop=face" alt="Customer" class="testimonial-avatar">
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-quote-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M11 7H7a4 4 0 0 0-4 4v6h6v-6H5a4 4 0 0 1 4-4h2V7zm10 0h-4a4 4 0 0 0-4 4v6h6v-6h-4a4 4 0 0 1 4-4h2V7z"/>
+                            </svg>
+                        </div>
+                        <p class="testimonial-text">Frank and his crew did a cement patio and sidewalk at my house. I can't say enough about his professionalism, courteousness and respect throughout the whole process. I would definitely recommend them to anyone. Great crew - we will be utilizing Frank's company for future projects.</p>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=60&h=60&fit=crop&crop=face" alt="Customer" class="testimonial-avatar">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Social Section -->
+        <section class="social-section">
+            <div class="container">
+                <div class="social-content">
+                    <h2 class="social-headline">Stay Social</h2>
+                    <p class="social-subheadline">Keep an eye on some of our latest work</p>
+
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Facebook" target="_blank" rel="noopener">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Instagram" target="_blank" rel="noopener">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter" target="_blank" rel="noopener">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section contact-dark" id="contact">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h2 class="contact-headline">Let's talk<br>about your<br>project</h2>
+                        <p class="contact-description">Fill out the form, or call us to set up a meeting.</p>
+                        <p class="contact-phone">978.996.2483</p>
+                    </div>
+
+                    <form class="contact-form" action="#" method="POST">
+                        <div class="form-group">
+                            <input type="text" name="name" placeholder="Full name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" name="phone" placeholder="Phone number">
+                        </div>
+                        <div class="form-group">
+                            <input type="email" name="email" placeholder="Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea name="message" placeholder="Message" rows="4"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-accent btn-full">
+                            Send
+                            <span class="btn-icon">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                    <polyline points="12 5 19 12 12 19"></polyline>
+                                </svg>
+                            </span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer footer-dark">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <img src="assets/logo-rudis-enterprises-light.svg" alt="Rudi's Enterprises" class="logo-image">
+                    </div>
+                    <p class="footer-description">The quality of our work and our level of service really speaks for itself.</p>
+                </div>
+
+                <div class="footer-nav">
+                    <h4 class="footer-heading">Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Our Work</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-nav">
+                    <h4 class="footer-heading">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Kitchen</a></li>
+                        <li><a href="#">Bathroom</a></li>
+                        <li><a href="#">Landscaping</a></li>
+                        <li><a href="#" class="link-accent">Additions</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact">
+                    <h4 class="footer-heading">Contact</h4>
+                    <p class="footer-phone">978.996.2483</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link" aria-label="Facebook" target="_blank" rel="noopener">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Instagram" target="_blank" rel="noopener">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="copyright">&copy; 2025 Rudi's Enterprises. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
